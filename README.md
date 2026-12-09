@@ -1,6 +1,6 @@
 # UbuntuMaker — Portal principal
 
-Portal de ferramentas digitais e recursos educacionais do laboratório UbuntuMaker, vinculado ao NuRIA (Núcleo de Robótica e Inteligência Artificial) do IFSP – Câmpus Hortolândia.
+Portal de ferramentas digitais e recursos educacionais do laboratório UbuntuMaker, vinculado ao NuRIA (Núcleo de Robótica e Inteligência Artificial) do IFSP (Instituto Federal de Educação, Ciência e Tecnologia de São Paulo) – Câmpus Hortolândia.
 
 O portal reúne os catálogos de corte a laser e impressão 3D. Eletrônica e Área da equipe aparecem como áreas em preparação.
 

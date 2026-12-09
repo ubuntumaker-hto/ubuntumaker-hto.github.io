@@ -50,7 +50,7 @@ a:focus-visible { outline: 3px solid var(--vinho-claro); outline-offset: 4px; }
     gap: 16px;
     padding-block: 8px;
 }
-.topo .marca { width: clamp(122px, 14vw, 176px); flex-shrink: 0; }
+.topo .marca { width: clamp(96px, 14vw, 176px); flex-shrink: 0; }
 .instituicao, .instituicao-rodape {
     display: flex;
     align-items: center;
@@ -63,7 +63,7 @@ a:focus-visible { outline: 3px solid var(--vinho-claro); outline-offset: 4px; }
     font-size: clamp(.8rem, 1.22vw, 1rem);
     line-height: 1.2;
 }
-.instituicao strong { text-transform: uppercase; }
+.instituicao p { max-width: 32ch; }
 
 .apresentacao {
     background: #fcf5eb url("assets/img/ondas.svg") center bottom / cover no-repeat;
