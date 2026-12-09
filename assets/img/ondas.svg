@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 300" preserveAspectRatio="xMidYMax slice">
+  <defs>
+    <linearGradient id="fundo" x2="1" y2="1">
+      <stop stop-color="#fffaf4"/>
+      <stop offset="1" stop-color="#f8ead7"/>
+    </linearGradient>
+    <linearGradient id="onda">
+      <stop stop-color="#e6dca2" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#d9cc8d" stop-opacity=".58"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#fundo)" d="M0 0h1500v300H0z"/>
+  <path fill="#f5dfb9" opacity=".43" d="M0 223c205 74 389 69 601 34 151-25 239-125 390-114 134 9 209 87 364 1 49-28 97-59 145-77v233H0z"/>
+  <g fill="none" stroke="#a66e70" stroke-width="7" opacity=".21" transform="translate(1254 162)">
+    <path d="M-27-86l6-23h42l6 23 23 10 21-12 29 29-12 21 10 23 23 6v41l-23 7-10 23 12 21-29 29-21-12-23 10-6 23h-42l-6-23-23-10-21 12-29-29 12-21-10-23-23-7V-9l23-6 10-23-12-21 29-29 21 12z"/>
+    <circle cy="10" r="59"/>
+  </g>
+  <path fill="url(#onda)" d="M0 300h540c199 0 352-87 500-85 138 2 200 65 305 15 64-30 101-67 155-75v145z"/>
+  <path fill="#efbd90" opacity=".59" d="M841 300c114-28 178-64 280-61 79 3 128 31 200 26 73-5 115-42 179-51v86z"/>
+</svg>
