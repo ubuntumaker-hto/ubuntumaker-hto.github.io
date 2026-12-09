@@ -3,89 +3,83 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Portal de ferramentas digitais e recursos educacionais do laboratório UbuntuMaker.">
-    <title>UbuntuMaker — Laboratório Maker</title>
+    <meta name="description" content="Ferramentas e recursos do laboratório de fabricação digital UbuntuMaker do IFSP – Câmpus Hortolândia.">
+    <title>UbuntuMaker HTO — Laboratório de Fabricação Digital</title>
     <link rel="icon" href="assets/img/logo-ubuntumaker.png" type="image/png">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <a class="atalho" href="#conteudo">Ir para o conteúdo</a>
+
     <header class="topo">
-        <div class="limite topo-conteudo">
-            <img class="marca" src="assets/img/logo-ubuntumaker.png" width="136" height="68" alt="UbuntuMaker">
+        <div class="marcas">
             <div class="instituicao">
-                <img class="marca-ifsp" src="https://imagens.ifsp.edu.br/wp-content/uploads/photo-gallery/Campus_HTO/thumb/Marca_IFSP_2015_Hto_H_1.png?bwg=1724331302" width="352" height="126" alt="Instituto Federal de São Paulo — Campus Hortolândia">
+                <img src="assets/img/simbolo-ifsp.png" width="225" height="225" alt="">
+                <p><strong>Instituto Federal</strong><br>São Paulo<br>Câmpus Hortolândia</p>
             </div>
+            <img class="marca" src="assets/img/logo-ubuntumaker.png" width="136" height="68" alt="UbuntuMaker">
         </div>
+        <nav class="menu" aria-label="Menu institucional">
+            <ul>
+                <li><span aria-disabled="true">Equipe</span></li>
+                <li><span aria-disabled="true">Conheça o espaço</span></li>
+                <li><span aria-disabled="true">Fale conosco</span></li>
+            </ul>
+        </nav>
     </header>
 
-    <main id="conteudo" tabindex="-1">
-        <section class="apresentacao" aria-labelledby="titulo">
-            <div class="limite apresentacao-conteudo">
-                <p class="chamada">Laboratório Maker</p>
-                <h1 id="titulo">Ubuntu<span>Maker</span></h1>
-                <p class="slogan">Crie, experimente e compartilhe.</p>
-                <p class="descricao">Portal de ferramentas digitais e recursos educacionais para fabricação digital, eletrônica e desenvolvimento de projetos tecnológicos.</p>
-            </div>
-        </section>
+    <main id="conteudo" class="limite" tabindex="-1">
+        <div class="apresentacao">
+            <h1>UbuntuMaker HTO</h1>
+            <p>Acesse nossas ferramentas e recursos.</p>
+        </div>
 
-        <section class="limite areas" aria-labelledby="titulo-areas">
-            <div class="areas-cabecalho">
-                <h2 id="titulo-areas">Áreas do laboratório</h2>
-                <p>O que você deseja criar?</p>
-            </div>
-            <div class="grade">
-                <article class="cartao cartao--laser">
-                    <img class="ilustracao" src="assets/img/corte-laser.svg" width="320" height="174" alt="">
-                    <div class="cartao-conteudo">
-                        <p class="categoria">Fabricação digital</p>
-                        <h3>Corte a laser</h3>
-                        <p>Modelos, geradores paramétricos e ferramentas para corte e gravação a laser.</p>
-                        <a class="acao" href="https://ubuntumaker-hto.github.io/site-corte-a-laser/" aria-label="Acessar ferramentas de corte a laser">Acessar ferramentas <span aria-hidden="true">→</span></a>
-                    </div>
-                </article>
-                <article class="cartao cartao--3d">
-                    <img class="ilustracao" src="assets/img/impressao-3d.svg" width="320" height="174" alt="">
-                    <div class="cartao-conteudo">
-                        <p class="categoria">Fabricação digital</p>
-                        <h3>Impressão 3D</h3>
-                        <p>Ferramentas para modelagem, criação e preparação de objetos tridimensionais.</p>
-                        <a class="acao" href="https://ubuntumaker-hto.github.io/site-impressao-3d/" aria-label="Acessar ferramentas de impressão 3D">Acessar ferramentas <span aria-hidden="true">→</span></a>
-                    </div>
-                </article>
-                <article class="cartao cartao--eletronica">
-                    <img class="ilustracao" src="assets/img/eletronica.svg" width="320" height="174" alt="">
-                    <div class="cartao-conteudo">
-                        <p class="categoria">Desenvolvimento tecnológico</p>
-                        <h3>Eletrônica</h3>
-                        <p>Projetos, ferramentas e recursos educacionais para eletrônica, robótica e sistemas embarcados.</p>
-                        <p class="situacao"><span class="relogio" aria-hidden="true"></span> Em breve</p>
-                    </div>
-                </article>
-                <article class="cartao cartao--equipe">
-                    <img class="ilustracao" src="assets/img/equipe.svg" width="320" height="174" alt="">
-                    <div class="cartao-conteudo">
-                        <p class="categoria">Gestão</p>
-                        <h3>Área da equipe</h3>
-                        <p>Recursos para organização, operação e gestão das atividades do laboratório UbuntuMaker.</p>
-                        <p class="situacao"><span class="relogio" aria-hidden="true"></span> Em breve</p>
-                    </div>
-                </article>
-            </div>
+        <section class="grade" aria-label="Ferramentas e recursos">
+            <article class="cartao">
+                <img src="assets/img/corte-laser.svg" width="88" height="88" alt="">
+                <h2 id="laser">Corte a laser</h2>
+                <a class="indicador disponivel" id="acesso-laser" aria-labelledby="acesso-laser laser" href="https://ubuntumaker-hto.github.io/site-corte-a-laser/">Clique aqui</a>
+            </article>
+            <article class="cartao">
+                <img src="assets/img/impressao-3d.svg" width="88" height="88" alt="">
+                <h2 id="impressao">Impressão 3D</h2>
+                <a class="indicador disponivel" id="acesso-impressao" aria-labelledby="acesso-impressao impressao" href="https://ubuntumaker-hto.github.io/site-impressao-3d/">Clique aqui</a>
+            </article>
+            <article class="cartao">
+                <img src="assets/img/eletronica.svg" width="88" height="88" alt="">
+                <h2>Eletrônica</h2>
+                <p class="indicador em-breve">Em breve</p>
+            </article>
+            <article class="cartao">
+                <img src="assets/img/corte-adesivos.svg" width="88" height="88" alt="">
+                <h2>Corte de adesivos</h2>
+                <p class="indicador em-breve">Em breve</p>
+            </article>
+            <article class="cartao">
+                <img src="assets/img/iot.svg" width="88" height="88" alt="">
+                <h2>IoT</h2>
+                <p class="indicador em-breve">Em breve</p>
+            </article>
+            <article class="cartao">
+                <img src="assets/img/agendamento.svg" width="88" height="88" alt="">
+                <h2>Agende a utilização</h2>
+                <p class="indicador em-breve">Em breve</p>
+            </article>
+            <article class="cartao">
+                <img src="assets/img/gestao.svg" width="88" height="88" alt="">
+                <h2>Gestão do espaço</h2>
+                <p class="indicador equipe">Somente equipe</p>
+            </article>
         </section>
     </main>
 
     <footer class="rodape">
-        <div class="limite rodape-conteudo">
-            <img class="marca" src="assets/img/logo-ubuntumaker.png" width="136" height="68" alt="UbuntuMaker">
-            <p><strong>NuRIA</strong><br>Núcleo de Robótica e Inteligência Artificial</p>
-            <div class="instituicao-rodape">
-                <img class="marca-ifsp" src="https://imagens.ifsp.edu.br/wp-content/uploads/photo-gallery/Campus_HTO/thumb/Marca_IFSP_2015_Hto_H_1.png?bwg=1724331302" width="352" height="126" alt="Instituto Federal de São Paulo — Campus Hortolândia">
-            </div>
-            <p class="lema">Educação • Tecnologia • Fabricação digital</p>
+        <div class="rodape-meta">
+            <span>IFSP – Câmpus Hortolândia</span>
             <a href="https://github.com/ubuntumaker-hto">GitHub</a>
             <span>v0.1.0 · 2026</span>
         </div>
+        <p class="apoio">Apoio à organização: <strong>NuRIA</strong></p>
     </footer>
 </body>
 </html>

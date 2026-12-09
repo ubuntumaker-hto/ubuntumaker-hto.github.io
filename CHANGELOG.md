@@ -2,6 +2,12 @@
 
 ## Não publicado
 
+- Redesign experimental do portal com cabeçalho institucional, apresentação central e sete cartões de acesso ou situação.
+- Grade responsiva de uma a quatro colunas com cartões de dimensões equivalentes e última linha centralizada.
+- SVGs locais, foco de teclado visível e rodapé compacto com crédito ao NuRIA, identificação do IFSP e versão existente.
+- Referência de partida: `0f6bbfa` (`teste/interface-ifsp`). A implementação altera `index.html`, `style.css`, os ícones em `assets/img/` e o `README.md`.
+- Playwright com Chromium validou 12 larguras, recursos locais, teclado e navegação na mesma aba com destinos simulados.
+
 ### v0.1.0
 
 - Página inicial responsiva com quatro áreas do laboratório.
