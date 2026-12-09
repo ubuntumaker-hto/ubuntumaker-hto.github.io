@@ -1,27 +1,30 @@
-# UbuntuMaker — Portal principal
+# UbuntuMaker HTO — Portal principal
 
-Portal de ferramentas digitais e recursos educacionais do laboratório UbuntuMaker, vinculado ao NuRIA (Núcleo de Robótica e Inteligência Artificial) do IFSP (Instituto Federal de Educação, Ciência e Tecnologia de São Paulo) – Câmpus Hortolândia.
+Portal de ferramentas e recursos do laboratório de fabricação digital UbuntuMaker do IFSP – Câmpus Hortolândia. O NuRIA apoia a organização do espaço.
 
-O portal reúne os catálogos de corte a laser e impressão 3D. Eletrônica e Área da equipe aparecem como áreas em preparação.
+## Executar no Ubuntu
 
-## Executar localmente
-
-Na raiz do repositório, execute:
+Na raiz da branch experimental `ubuntumaker-teste`, execute:
 
 ```sh
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-Acesse <http://127.0.0.1:8000/>. O portal usa HTML e CSS nativos, com imagens locais. O GitHub Pages pode servir os arquivos diretamente, sem etapa de build.
+Abra <http://127.0.0.1:8000/>. O portal usa HTML, CSS e SVG locais. Não há etapa de build nem dependências além do Python 3 para servir os arquivos no teste local.
+
+## Cartões e navegação
+
+Para acrescentar uma ferramenta, inclua um `article.cartao` em `section.grade` com o SVG local, o título e o indicador correspondente. A grade passa de uma para duas, três e quatro colunas a partir de 480, 800 e 1100 px. A última linha fica centralizada com cartões da mesma largura das demais.
+
+Corte a laser e Impressão 3D abrem na mesma aba. Os demais cartões exibem seu estado. Os três itens do menu institucional aguardam páginas correspondentes.
 
 ## Identidade visual
 
-- O logotipo UbuntuMaker foi copiado de [site-corte-a-laser](https://github.com/ubuntumaker-hto/site-corte-a-laser), no caminho `assets/img/logo-ubuntumaker.png`.
-- As ilustrações SVG foram criadas para este portal. A grade tem uma coluna abaixo de 600 px, duas entre 600 e 1099 px e quatro a partir de 1100 px.
-- O cabeçalho e o rodapé usam o [símbolo do Instituto Federal](https://github.com/mmatias2405/clone-portal-IFSP/blob/HEAD/Imagens/ifsp.png) acompanhado da identificação do IFSP – Câmpus Hortolândia. Para esta prévia foi usada uma cópia pública do símbolo. O NuRIA é identificado por seu nome no rodapé.
+- O arquivo original `assets/img/logo-ubuntumaker.png` foi copiado de [site-corte-a-laser](https://github.com/ubuntumaker-hto/site-corte-a-laser) na implementação inicial.
+- O símbolo do IFSP foi recuperado de `assets/img/simbolo-ifsp.png` no commit `83f5e3d` e aparece ao lado da identificação do câmpus. O ambiente de desenvolvimento bloqueou o download da [assinatura horizontal do acervo do IFSP](https://imagens.ifsp.edu.br/wp-content/uploads/photo-gallery/Campus_HTO/thumb/Marca_IFSP_2015_Hto_H_1.png?bwg=1724331302), que era carregada remotamente na referência experimental.
 
-## Validação da v0.1.0
+## Validação da interface experimental
 
-A referência de partida foi `main` no commit `973d1f5`. A validação local usa Playwright com Chromium para conferir a página inicial, os recursos locais, os links, a navegação por teclado e os pontos de quebra da grade.
+A branch local `ubuntumaker-teste` parte do commit `0f6bbfa` de `teste/interface-ifsp`. O GitHub não anunciava uma branch com o nome `ubuntumaker-teste` durante a implementação.
 
-Foram verificadas oito larguras de 320 a 1366 px, incluindo os limites da grade, sem rolagem horizontal. Também foram verificados os recursos locais, o foco visível, a abertura dos três links na mesma aba com respostas simuladas e a ausência de erros no console local. A organização no GitHub respondeu com HTTP 200. A rede do ambiente bloqueou a consulta direta aos dois portais no GitHub Pages.
+Playwright com Chromium verificou a página e as imagens locais, os estados dos cartões e do menu, o atalho de conteúdo e o foco por teclado. A grade teve dimensões equivalentes, última linha centralizada e ausência de rolagem horizontal em 12 larguras de 320 a 1671 px. Os destinos foram simulados para conferir as URLs e a abertura na mesma aba. O GitHub da organização respondeu com HTTP 200. O acesso direto aos dois portais temáticos foi bloqueado pela rede do ambiente de desenvolvimento.
