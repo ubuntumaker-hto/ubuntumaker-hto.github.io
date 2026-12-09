@@ -50,14 +50,20 @@ a:focus-visible { outline: 3px solid var(--vinho-claro); outline-offset: 4px; }
     gap: 16px;
     padding-block: 8px;
 }
-.topo .marca { width: clamp(122px, 14vw, 176px); flex-shrink: 0; }
+.topo .marca { width: clamp(96px, 14vw, 176px); flex-shrink: 0; }
+.instituicao, .instituicao-rodape {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.simbolo-ifsp { width: clamp(38px, 4.5vw, 60px); flex-shrink: 0; }
 .instituicao {
     padding-left: clamp(12px, 2vw, 28px);
     border-left: 2px solid var(--vinho);
     font-size: clamp(.8rem, 1.22vw, 1rem);
     line-height: 1.2;
 }
-.instituicao strong { text-transform: uppercase; }
+.instituicao p { max-width: 32ch; }
 
 .apresentacao {
     background: #fcf5eb url("assets/img/ondas.svg") center bottom / cover no-repeat;
@@ -157,6 +163,7 @@ h3 { color: var(--vinho); font-size: clamp(1.35rem, 2vw, 1.75rem); letter-spacin
     font-size: .87rem;
     line-height: 1.25;
 }
+.instituicao-rodape .simbolo-ifsp { width: 42px; border-radius: 4px; }
 .rodape .marca { width: 118px; border-radius: 8px; background: #fff; }
 .rodape a { color: inherit; font-weight: 700; width: fit-content; }
 .rodape a:focus-visible { outline-color: var(--amarelo); }
