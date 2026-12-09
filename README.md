@@ -18,7 +18,7 @@ Acesse <http://127.0.0.1:8000/>. O portal usa HTML e CSS nativos, com imagens lo
 
 - O logotipo UbuntuMaker foi copiado de [site-corte-a-laser](https://github.com/ubuntumaker-hto/site-corte-a-laser), no caminho `assets/img/logo-ubuntumaker.png`.
 - As ilustrações SVG foram criadas para este portal. A grade tem uma coluna abaixo de 600 px, duas entre 600 e 1099 px e quatro a partir de 1100 px.
-- O cabeçalho e o rodapé usam o [símbolo do Instituto Federal](https://github.com/mmatias2405/clone-portal-IFSP/blob/HEAD/Imagens/ifsp.png) acompanhado da identificação do IFSP – Câmpus Hortolândia. Para esta prévia foi usada uma cópia pública do símbolo. O NuRIA é identificado por seu nome no rodapé.
+- O cabeçalho e o rodapé exibem a [marca colorida oficial do IFSP — Campus Hortolândia](https://imagens.ifsp.edu.br/wp-content/uploads/photo-gallery/Campus_HTO/thumb/Marca_IFSP_2015_Hto_H_1.png?bwg=1724331302), carregada do acervo do IFSP. O NuRIA é identificado por seu nome no rodapé.
 
 ## Validação da v0.1.0
 
