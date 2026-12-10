@@ -1,5 +1,9 @@
 # Histórico de alterações
 
+## Documentação — 10/12/2026
+
+- Registro centralizado do monitoramento GA4 e painel Data Studio em `docs/MONITORAMENTO.md`; sem alteração funcional ou de versão.
+
 ## v0.2.0 (preparada para produção)
 
 - Integração opcional com GA4 em `analytics.js`, com Consent Mode básico, escolha persistente e revogação pelo rodapé. O modo de produção permite a coleta apenas na página inicial oficial e com autorização. Ambientes locais e experimentais continuam bloqueados.
