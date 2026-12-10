@@ -33,6 +33,8 @@ Playwright com Chromium verificou a página e as imagens locais, os estados dos 
 
 ## Estatísticas de visitas
 
+Consulte a [documentação centralizada de monitoramento](docs/MONITORAMENTO.md), incluindo o painel Data Studio e as pendências administrativas.
+
 O módulo `analytics.js` usa JavaScript nativo e Google Consent Mode básico com a propriedade `G-M36REG812P`. A tag do Google é solicitada apenas depois de **Aceitar**. **Recusar** mantém a coleta desativada. O botão **Preferências de cookies** no rodapé permite voltar ao aviso e revogar a autorização. A revogação bloqueia eventos futuros e remove os cookies de estatísticas do portal. A escolha fica no armazenamento local do navegador. Se o armazenamento estiver bloqueado, vale até sair da página.
 
 O portal registra uma visualização da página inicial por ativação da coleta na página. O módulo usa título e endereço canônicos, omite o endereço de referência e não lê formulários, parâmetros de URL, identificadores de contas ou conteúdo dos projetos. Com a autorização, o GA4 pode usar um identificador aleatório do navegador nos cookies de estatísticas. Os sinais do Google, a personalização de anúncios e os três tipos de consentimento publicitário ficam desativados no código.
