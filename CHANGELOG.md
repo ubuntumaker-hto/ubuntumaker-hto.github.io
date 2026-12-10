@@ -1,5 +1,9 @@
 # Histórico de alterações
 
+## Não publicado
+
+- Atualiza o README do portal para refletir a configuração de produção e a conferência pendente da Medição otimizada. Base `ae03740`. Alteração em `README.md` e `CHANGELOG.md`.
+
 ## Documentação — 10/12/2026
 
 - Registro centralizado do monitoramento GA4 e painel Data Studio em `docs/MONITORAMENTO.md`; sem alteração funcional ou de versão.

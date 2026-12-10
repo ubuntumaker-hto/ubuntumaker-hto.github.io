@@ -2,17 +2,17 @@
 
 Portal de ferramentas e recursos do laboratório de fabricação digital UbuntuMaker do IFSP – Câmpus Hortolândia. O NuRIA apoia a organização do espaço.
 
-Versão preparada para produção: **0.2.0**.
+Versão configurada para produção: **0.2.0**.
 
 ## Executar no Ubuntu
 
-Na raiz da branch experimental `ubuntumaker-teste`, execute:
+Na raiz do repositório, execute:
 
 ```sh
-python3 -m http.server 8000 --bind 127.0.0.1
+python3 -m http.server 3100 --bind 127.0.0.1
 ```
 
-Abra <http://127.0.0.1:8000/>. O portal usa HTML, CSS, JavaScript e SVG locais. Não há etapa de build nem dependências além do Python 3 para servir os arquivos no teste local.
+Abra <http://127.0.0.1:3100/>. O portal usa HTML, CSS, JavaScript e SVG locais. Não há etapa de build nem dependências além do Python 3 para servir os arquivos no teste local.
 
 ## Cartões e navegação
 
@@ -35,12 +35,12 @@ Playwright com Chromium verificou a página e as imagens locais, os estados dos 
 
 Consulte a [documentação centralizada de monitoramento](docs/MONITORAMENTO.md), incluindo o painel Data Studio e as pendências administrativas.
 
-O módulo `analytics.js` usa JavaScript nativo e Google Consent Mode básico com a propriedade `G-M36REG812P`. A tag do Google é solicitada apenas depois de **Aceitar**. **Recusar** mantém a coleta desativada. O botão **Preferências de cookies** no rodapé permite voltar ao aviso e revogar a autorização. A revogação bloqueia eventos futuros e remove os cookies de estatísticas do portal. A escolha fica no armazenamento local do navegador. Se o armazenamento estiver bloqueado, vale até sair da página.
+O módulo `analytics.js` usa JavaScript nativo e Google Consent Mode básico com o ID de medição `G-M36REG812P`. A tag do Google é solicitada apenas depois de **Aceitar**. **Recusar** mantém a coleta desativada. O botão **Preferências de cookies** no rodapé permite voltar ao aviso e revogar a autorização. A revogação bloqueia eventos futuros e remove os cookies de estatísticas do portal. A escolha fica no armazenamento local do navegador. Se o armazenamento estiver bloqueado, vale até sair da página.
 
 O portal registra uma visualização da página inicial por ativação da coleta na página. O módulo usa título e endereço canônicos, omite o endereço de referência e não lê formulários, parâmetros de URL, identificadores de contas ou conteúdo dos projetos. Com a autorização, o GA4 pode usar um identificador aleatório do navegador nos cookies de estatísticas. Os sinais do Google, a personalização de anúncios e os três tipos de consentimento publicitário ficam desativados no código.
 
 A versão 0.2.0 usa `environment: "production"` no `index.html`. Além dessa configuração e do consentimento, o módulo exige a origem HTTPS e o caminho exato da página inicial oficial, `https://ubuntumaker-hto.github.io/`, sem parâmetros de consulta. Testes locais, endereços de prévia e subdiretórios não carregam a tag. Use `environment: "test"` se precisar simular a interface com a coleta desligada na própria URL oficial.
 
-Antes de ativar a versão de produção, confirme no fluxo web do GA4 que a **Medição otimizada** está desativada e que os sinais do Google, a personalização de anúncios, a coleta de dados fornecidos pelo usuário e as integrações publicitárias estão desativados na propriedade. Essas configurações administrativas ficam fora do portal.
+A configuração efetiva da Medição otimizada ainda precisa ser conferida no fluxo web do GA4. A configuração esperada mantém a Medição otimizada, os sinais do Google, a personalização de anúncios, a coleta de dados fornecidos pelo usuário e as integrações publicitárias desativados.
 
 Para validar localmente, sirva a página conforme as instruções acima e confirme, na aba Rede do navegador, a ausência de requisições ao Google ao aceitar, recusar e revogar. Para exercitar a coleta em testes automatizados, intercepte a origem oficial, sirva o HTML da versão candidata nessa origem interceptada e substitua a tag e os endpoints do Google por respostas locais.
