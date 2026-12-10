@@ -2,6 +2,10 @@
 
 ## Não publicado
 
+- Integração opcional com GA4 em `analytics.js`, com Consent Mode básico, escolha persistente e revogação pelo rodapé. O HTML experimental mantém a coleta desativada.
+- Referência da integração: `a030212` (`ubuntumaker-teste`). A integração altera também `index.html`, `style.css` e `README.md` para incluir os controles e documentar a configuração de produção.
+- Playwright com Chromium validou consentimento, revogação, bloqueio fora de produção e regressões de navegação e layout. As requisições do Google foram simuladas localmente.
+
 - Redesign experimental do portal com cabeçalho institucional, apresentação central e sete cartões de acesso ou situação.
 - Grade responsiva de uma a quatro colunas com cartões de dimensões equivalentes e última linha centralizada.
 - SVGs locais, foco de teclado visível e rodapé compacto com crédito ao NuRIA, identificação do IFSP e versão existente.
