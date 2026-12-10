@@ -7,6 +7,21 @@
     <title>UbuntuMaker HTO — Laboratório de Fabricação Digital</title>
     <link rel="icon" href="assets/img/logo-ubuntumaker.png" type="image/png">
     <link rel="stylesheet" href="style.css">
+    <meta name="referrer" content="no-referrer">
+    <script type="module">
+        import { initAnalytics } from "./analytics.js";
+
+        initAnalytics({
+            measurementId: "G-M36REG812P",
+            productionUrl: new URL("https://ubuntumaker-hto.github.io/"),
+            environment: "production",
+            preferenceKey: "ubuntumaker-portal-analytics-v1",
+            notice: document.querySelector("#aviso-cookies"),
+            preferences: document.querySelector("#preferencias-cookies"),
+            accept: document.querySelector("#aceitar-cookies"),
+            refuse: document.querySelector("#recusar-cookies"),
+        });
+    </script>
 </head>
 <body>
     <a class="atalho" href="#conteudo">Ir para o conteúdo</a>
@@ -27,6 +42,14 @@
             </ul>
         </nav>
     </header>
+
+    <section id="aviso-cookies" class="limite aviso-cookies" aria-label="Cookies de estatísticas" hidden>
+        <p>Com sua autorização, usamos cookies do Google Analytics para medir visitas ao portal.</p>
+        <div class="acoes-cookies">
+            <button id="aceitar-cookies" type="button">Aceitar</button>
+            <button id="recusar-cookies" type="button">Recusar</button>
+        </div>
+    </section>
 
     <main id="conteudo" class="limite" tabindex="-1">
         <div class="apresentacao">
@@ -77,7 +100,8 @@
         <div class="rodape-meta">
             <span>IFSP – Câmpus Hortolândia</span>
             <a href="https://github.com/ubuntumaker-hto">GitHub</a>
-            <span>v0.1.0 · 2026</span>
+            <button id="preferencias-cookies" type="button" aria-controls="aviso-cookies" hidden>Preferências de cookies</button>
+            <span>v0.2.0 · 2026</span>
         </div>
         <p class="apoio">Apoio à organização: <strong>NuRIA</strong></p>
     </footer>

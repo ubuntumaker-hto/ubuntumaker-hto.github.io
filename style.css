@@ -187,3 +187,43 @@ h1 {
     .menu ul { justify-content: center; }
     .menu li:last-child { padding-right: 8px; }
 }
+
+.aviso-cookies:not([hidden]) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px 16px;
+    margin-block: 12px 0;
+    padding: 10px 14px;
+    border: 1px solid var(--linha);
+    border-radius: 8px;
+    background: var(--cartao);
+    color: var(--secundario);
+    font-size: .875rem;
+}
+.acoes-cookies { display: flex; gap: 8px; }
+.acoes-cookies button, #preferencias-cookies {
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+}
+.acoes-cookies button {
+    min-width: 84px;
+    min-height: 44px;
+    padding: 4px 12px;
+    border: 1px solid var(--secundario);
+    border-radius: 4px;
+    background: var(--fundo);
+}
+.acoes-cookies button:hover { background: var(--linha); }
+#preferencias-cookies {
+    padding: 0;
+    border: 0;
+    background: none;
+    text-decoration: underline;
+}
+.acoes-cookies button:focus-visible, #preferencias-cookies:focus-visible {
+    outline: 3px solid var(--foco);
+    outline-offset: 4px;
+}
