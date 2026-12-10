@@ -2,6 +2,8 @@
 
 Portal de ferramentas e recursos do laboratório de fabricação digital UbuntuMaker do IFSP – Câmpus Hortolândia. O NuRIA apoia a organização do espaço.
 
+Versão preparada para produção: **0.2.0**.
+
 ## Executar no Ubuntu
 
 Na raiz da branch experimental `ubuntumaker-teste`, execute:
@@ -35,8 +37,8 @@ O módulo `analytics.js` usa JavaScript nativo e Google Consent Mode básico com
 
 O portal registra uma visualização da página inicial por ativação da coleta na página. O módulo usa título e endereço canônicos, omite o endereço de referência e não lê formulários, parâmetros de URL, identificadores de contas ou conteúdo dos projetos. Com a autorização, o GA4 pode usar um identificador aleatório do navegador nos cookies de estatísticas. Os sinais do Google, a personalização de anúncios e os três tipos de consentimento publicitário ficam desativados no código.
 
-O `index.html` da branch experimental usa `environment: "test"`. A ativação deve ser feita exclusivamente no HTML servido pela implantação oficial, com `environment: "production"`. O módulo exige também a URL HTTPS exata `https://ubuntumaker-hto.github.io/` e ignora visitas com parâmetros de consulta. Testes locais, endereços de prévia e subdiretórios não carregam a tag.
+A versão 0.2.0 usa `environment: "production"` no `index.html`. Além dessa configuração e do consentimento, o módulo exige a origem HTTPS e o caminho exato da página inicial oficial, `https://ubuntumaker-hto.github.io/`, sem parâmetros de consulta. Testes locais, endereços de prévia e subdiretórios não carregam a tag. Use `environment: "test"` se precisar simular a interface com a coleta desligada na própria URL oficial.
 
 Antes de ativar a versão de produção, confirme no fluxo web do GA4 que a **Medição otimizada** está desativada e que os sinais do Google, a personalização de anúncios, a coleta de dados fornecidos pelo usuário e as integrações publicitárias estão desativados na propriedade. Essas configurações administrativas ficam fora do portal.
 
-Para validar localmente, sirva a página conforme as instruções acima e confirme, na aba Rede do navegador, a ausência de requisições ao Google ao aceitar, recusar e revogar. Para exercitar a coleta em testes automatizados, intercepte a origem oficial, sirva o HTML local com o modo de produção apenas na resposta simulada e substitua a tag e os endpoints do Google por respostas locais.
+Para validar localmente, sirva a página conforme as instruções acima e confirme, na aba Rede do navegador, a ausência de requisições ao Google ao aceitar, recusar e revogar. Para exercitar a coleta em testes automatizados, intercepte a origem oficial, sirva o HTML da versão candidata nessa origem interceptada e substitua a tag e os endpoints do Google por respostas locais.
